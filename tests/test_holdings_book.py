@@ -34,8 +34,9 @@ def test_two_books_keep_their_own_shares():
     assert mine_rows["南方航空"]["shares"] == 12500
     assert "holdings" not in MINE.book()
     assert VIRTUAL.book()["account_owner"] == "assistant"
-    assert VIRTUAL.cash_cny() == 269387.6
-    assert virtual_rows["兆易创新"]["shares"] == 100
+    assert VIRTUAL.cash_cny() == 271006.17
+    assert virtual_rows["兆易创新H"]["shares"] == 100
+    assert "兆易创新" not in virtual_rows
     assert virtual_rows["太古地产"]["shares"] == 1000
     assert "南方航空" not in virtual_rows
     assert "纳斯达克ETF华安" not in virtual_rows
@@ -176,7 +177,7 @@ def test_trade_does_not_rewrite_last_checked_at(tmp_path: Path):
 
 
 def test_virtual_check_is_not_the_last_trade():
-    assert VIRTUAL.last_checked_at() == "2026-12-16T10:43:05+08:00"
+    assert VIRTUAL.last_checked_at() == "2026-12-16T10:57:06+08:00"
     assert VIRTUAL.book()["as_of"] == "2026-09-18T14:07:38+08:00"
     assert VIRTUAL.rows()[3]["name"] == "黄金ETF易方达"
     assert VIRTUAL.rows()[3]["shares"] == 3114
