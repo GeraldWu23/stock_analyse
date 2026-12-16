@@ -68,7 +68,7 @@ def test_real_and_assistant_simulated_books_stay_separate():
     assert real["cash"]["account_cash_cny"] == 43452.12
     assert real_rows["南方航空"]["shares"] == 12500
     assert simulated["account_owner"] == "assistant"
-    assert simulated["cash"]["account_cash_cny"] == 271006.17
+    assert simulated["cash"]["account_cash_cny"] == 260747.87
     assert simulated_rows["兆易创新H"]["shares"] == 100
     assert simulated_rows["兆易创新H"]["currency"] == "HKD"
     assert simulated_rows["科创人工智能ETF易方达"]["shares"] == 35900

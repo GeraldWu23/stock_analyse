@@ -13,3 +13,4 @@
 {"record": "trade", "date": "2026-12-16", "time": "10:43:00", "timezone": "Asia/Shanghai", "name": "太古地产", "side": "卖", "shares": 200, "price": 23.82, "currency": "HKD", "ticker": "01972.HK"}
 {"record": "trade", "date": "2026-12-16", "time": "10:57:00", "timezone": "Asia/Shanghai", "name": "兆易创新", "side": "卖", "shares": 100, "price": 219.68, "currency": "CNY", "ticker": "603986.SH"}
 {"record": "trade", "date": "2026-12-16", "time": "10:57:00", "timezone": "Asia/Shanghai", "name": "兆易创新H", "side": "买", "shares": 100, "price": 241.8, "currency": "HKD", "ticker": "03986.HK"}
+{"record": "trade", "date": "2026-12-16", "time": "11:35:00", "timezone": "Asia/Shanghai", "name": "黄金ETF易方达", "side": "买", "shares": 1300, "price": 7.891, "currency": "CNY", "ticker": "159934.SZ"}
