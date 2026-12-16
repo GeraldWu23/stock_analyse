@@ -13,8 +13,8 @@
   "shares_are_sticky": true,
   "shares_rule": "除非发生新的模拟交易，否则不更新份额；市值用份额乘实时价格还原",
   "cash": {
-    "account_cash_cny": 259387.6,
-    "weight_pct": 56.71,
+    "account_cash_cny": 261006.17,
+    "weight_pct": 57.03,
     "included_in_total_assets": true
   },
   "holdings": [
@@ -24,10 +24,10 @@
       "type": "场内基金",
       "shares": 35900.0,
       "cost_price": 1.506,
-      "last_price": 1.238,
+      "last_price": 1.241,
       "currency": "CNY",
-      "market_value_cny": 44444.2,
-      "weight_pct": 9.72
+      "market_value_cny": 44551.9,
+      "weight_pct": 9.73
     },
     {
       "name": "电网设备ETF国泰",
@@ -35,10 +35,10 @@
       "type": "场内基金",
       "shares": 66600,
       "cost_price": 0.732,
-      "last_price": 0.583,
+      "last_price": 0.585,
       "currency": "CNY",
-      "market_value_cny": 38827.8,
-      "weight_pct": 8.49
+      "market_value_cny": 38961.0,
+      "weight_pct": 8.51
     },
     {
       "name": "绿色电力ETF富国",
@@ -46,9 +46,9 @@
       "type": "场内基金",
       "shares": 42400,
       "cost_price": 1.129,
-      "last_price": 1.136,
+      "last_price": 1.137,
       "currency": "CNY",
-      "market_value_cny": 48166.4,
+      "market_value_cny": 48208.8,
       "weight_pct": 10.53
     },
     {
@@ -57,10 +57,10 @@
       "type": "场内基金",
       "shares": 3114,
       "cost_price": 8.819364,
-      "last_price": 7.895,
+      "last_price": 7.89,
       "currency": "CNY",
-      "market_value_cny": 24585.03,
-      "weight_pct": 5.38
+      "market_value_cny": 24569.46,
+      "weight_pct": 5.37
     },
     {
       "name": "太古地产",
@@ -75,22 +75,22 @@
       "weight_pct": 4.38
     },
     {
-      "name": "兆易创新",
-      "ticker": "603986.SH",
-      "type": "股票",
+      "name": "兆易创新H",
+      "ticker": "03986.HK",
+      "type": "港股通",
       "shares": 100,
-      "cost_price": 219.18,
-      "last_price": 219.16,
-      "currency": "CNY",
-      "market_value_cny": 21916.0,
-      "weight_pct": 4.79
+      "cost_price": 241.8,
+      "last_price": 241.8,
+      "currency": "HKD",
+      "market_value_cny": 20349.43,
+      "weight_pct": 4.45
     }
   ],
   "totals": {
     "positions": 6,
-    "securities_cny": 197985.89,
-    "cash_cny": 259387.6,
-    "total_assets_cny": 457373.49,
+    "securities_cny": 196687.05,
+    "cash_cny": 261006.17,
+    "total_assets_cny": 457693.22,
     "hkd_to_cny": 0.8415811012
   }
 }
