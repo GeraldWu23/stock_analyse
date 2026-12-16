@@ -13,8 +13,8 @@
   "shares_are_sticky": true,
   "shares_rule": "除非发生新的模拟交易，否则不更新份额；市值用份额乘实时价格还原",
   "cash": {
-    "account_cash_cny": 288085.91,
-    "weight_pct": 61.17,
+    "account_cash_cny": 269387.6,
+    "weight_pct": 57.64,
     "included_in_total_assets": true
   },
   "holdings": [
@@ -24,10 +24,10 @@
       "type": "场内基金",
       "shares": 35900.0,
       "cost_price": 1.506,
-      "last_price": 1.248,
+      "last_price": 1.238,
       "currency": "CNY",
-      "market_value_cny": 44803.2,
-      "weight_pct": 9.49
+      "market_value_cny": 44444.2,
+      "weight_pct": 9.51
     },
     {
       "name": "电网设备ETF国泰",
@@ -35,10 +35,10 @@
       "type": "场内基金",
       "shares": 66600,
       "cost_price": 0.732,
-      "last_price": 0.58,
+      "last_price": 0.583,
       "currency": "CNY",
-      "market_value_cny": 38628.0,
-      "weight_pct": 8.18
+      "market_value_cny": 38827.8,
+      "weight_pct": 8.31
     },
     {
       "name": "绿色电力ETF富国",
@@ -46,40 +46,51 @@
       "type": "场内基金",
       "shares": 42400,
       "cost_price": 1.129,
-      "last_price": 1.146,
+      "last_price": 1.136,
       "currency": "CNY",
-      "market_value_cny": 48590.4,
-      "weight_pct": 10.29
+      "market_value_cny": 48166.4,
+      "weight_pct": 10.3
     },
     {
       "name": "黄金ETF易方达",
       "ticker": "159934.SZ",
       "type": "场内基金",
-      "shares": 3014,
-      "cost_price": 8.85,
-      "last_price": 8.268,
+      "shares": 3114,
+      "cost_price": 8.819364,
+      "last_price": 7.895,
       "currency": "CNY",
-      "market_value_cny": 24919.75,
-      "weight_pct": 5.28
+      "market_value_cny": 24585.03,
+      "weight_pct": 5.26
     },
     {
       "name": "太古地产",
       "ticker": "01972.HK",
       "type": "港股通",
-      "shares": 1200,
+      "shares": 1000,
       "cost_price": 19.865,
-      "last_price": 25.68,
+      "last_price": 23.82,
       "currency": "HKD",
-      "market_value_hkd": 30816.0,
-      "market_value_cny": 25933.37,
-      "weight_pct": 5.5
+      "market_value_hkd": 23820.0,
+      "market_value_cny": 20046.46,
+      "weight_pct": 4.29
+    },
+    {
+      "name": "兆易创新",
+      "ticker": "603986.SH",
+      "type": "股票",
+      "shares": 100,
+      "cost_price": 219.18,
+      "last_price": 219.16,
+      "currency": "CNY",
+      "market_value_cny": 21916.0,
+      "weight_pct": 4.69
     }
   ],
   "totals": {
-    "positions": 5,
-    "securities_cny": 182874.72,
-    "cash_cny": 288085.91,
-    "total_assets_cny": 470960.63,
+    "positions": 6,
+    "securities_cny": 197985.89,
+    "cash_cny": 269387.6,
+    "total_assets_cny": 467373.49,
     "hkd_to_cny": 0.8415811012
   }
 }
