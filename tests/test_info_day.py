@@ -18,6 +18,8 @@ def test_universe_is_not_taken_from_the_virtual_book():
     assert names[tickers.index("159632.SZ")]["kind"] == "etf"
     assert names[tickers.index("000333.SZ")]["name"] == "美的集团"
     assert names[tickers.index("000333.SZ")]["kind"] == "stock"
+    assert names[tickers.index("510880.SH")]["name"] == "红利ETF华泰柏瑞"
+    assert names[tickers.index("510880.SH")]["kind"] == "etf"
     assert "159632.SZ" not in virtual
     assert "688825.SH" not in virtual
     assert names[tickers.index("03986.HK")]["name"] == "兆易创新H"

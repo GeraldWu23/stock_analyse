@@ -13,6 +13,7 @@
   - 绿色电力ETF   sh561170   (绿色电力ETF 富国)
   - 科创AIETF     sh588730   (科创人工智能ETF 易方达)
   - 黄金ETF       sz159934   (黄金ETF 易方达)
+  - 红利ETF       sh510880   (红利ETF 华泰柏瑞)
 
 数据源: **腾讯 qt.gtimg.cn 优先, 新浪 hq.sinajs.cn 兜底**。
 两个接口都返回 GBK 编码的文本; 新浪需要携带 Referer 头。
@@ -52,6 +53,7 @@ WATCHLIST: list[tuple[str, str]] = [
     ("绿色电力ETF", "sh561170"),
     ("科创AIETF", "sh588730"),
     ("黄金ETF", "sz159934"),
+    ("红利ETF华泰柏瑞", "sh510880"),
 ]
 
 _TENCENT_URL = "https://qt.gtimg.cn/q={codes}"
