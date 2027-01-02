@@ -86,4 +86,6 @@ Whenever the user asks to 看持仓 / 持仓情况 / 你的持仓 / 我的持仓
 
 盘中监控先按 `data/info/universe.json` 打出全部监控项目的价格表，列是 **名称｜现价｜涨跌｜涨跌幅｜较上轮**。涨跌和涨跌幅相对昨收；较上轮是现价减上一轮现价。港股价格和涨跌用港元。没有有效现价或昨收时写 `暂不可用`。这张表不是持仓表，不写持仓金额和仓位。表后再写这一轮相对上一轮、以及相对今早开盘的分时变化：谁在延续、谁在回吐、谁横住。只有价格突破当日走势、本周高低或本月高低时，才单独写这段趋势，并配一次检索到的公开时事；没有突破就不要配时事，也不要编新闻。看持仓仍用上面的券商表。
 
+每天北京时间 16:20 的收盘综合分析按 `.cursor/skills/portfolio-deep-analysis/SKILL.md` 第 9 节。交易日先按完整日收盘检查虚拟仓，再按检查名单写月K、周K、日K和今日走势，并结合当天的市场新闻、国内政治和国际政治做评价和预告。休市日仍发报告，不做买卖。同一轮还要对照 `data/monitor/chip-export-watch.md` 看美国对华芯片出口管制有没有新进展，有重要消息就告诉用户。
+
 ETF/LOF rows are baskets, not single stocks. Do not run the 65-judge equity pipeline on them; analyze the index + top holdings instead.
