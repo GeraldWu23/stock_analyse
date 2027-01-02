@@ -80,10 +80,10 @@ book.trade(name="太古地产", side="卖", shares=1200, price=25.00)
 
 账本头可以有 `last_checked_at`，这是最后一次检查的时间。看完一本账即使不改份额，也调用 `book.mark_checked()`。不要把 `as_of`、`as_of_date` 或最近一笔交易说成最后检查。旧账本没有这个字段时，`last_checked_at()` 是空的。
 
-**Display rule:** in user-facing replies and markdown tables, use Chinese names (科创人工智能ETF、电网设备ETF、绿色电力ETF、南方航空、纳斯达克ETF、黄金ETF、太古地产、长鑫科技). Do not show ticker codes unless the user asks. Codes stay in `holdings.json` / CSV only. 电力ETF博时不在检查名单里。
+**Display rule:** in user-facing replies and markdown tables, use Chinese names (科创人工智能ETF、电网设备ETF、绿色电力ETF、南方航空、纳斯达克ETF、黄金ETF、太古地产、长鑫科技、兆易创新、美的集团、红利ETF华泰柏瑞). Do not show ticker codes unless the user asks. Codes stay in `holdings.json` / CSV only. 电力ETF博时不在检查名单里。
 
 Whenever the user asks to 看持仓 / 持仓情况 / 你的持仓 / 我的持仓, mimic the broker screenshot with this fixed column order: **名称｜今日盈亏｜成本价｜现价｜持仓金额｜持仓量｜仓位**. Show today's P&L as amount and percentage when both are available. Today's P&L means `(current price - previous close) × shares`, never cumulative holding P&L. If a valid live price or previous close is unavailable, show `暂不可用` and disclose the quote timestamp/fallback; never substitute cumulative P&L. Include cash and total assets after the positions, remembering that cash is already included in total assets. Use HKD for Hong Kong price/P&L fields and the stated FX rate only for portfolio value and weight.
 
-盘中监控的结论另写。正文讲这一轮相对上一轮、以及相对今早开盘的分时变化：谁在延续、谁在回吐、谁横住。不要把现价、持仓金额和仓位表当作监控正文。绝对值只在触发成交，或说明突破了哪一条日线、周线、月线时带一句。只有价格突破当日走势、本周高低或本月高低时，才单独写这段趋势，并配一次检索到的公开时事；没有突破就不要配时事，也不要编新闻。看持仓仍用上面的券商表。
+盘中监控先按 `data/info/universe.json` 打出全部监控项目的价格表，列是 **名称｜现价｜涨跌｜涨跌幅｜较上轮**。涨跌和涨跌幅相对昨收；较上轮是现价减上一轮现价。港股价格和涨跌用港元。没有有效现价或昨收时写 `暂不可用`。这张表不是持仓表，不写持仓金额和仓位。表后再写这一轮相对上一轮、以及相对今早开盘的分时变化：谁在延续、谁在回吐、谁横住。只有价格突破当日走势、本周高低或本月高低时，才单独写这段趋势，并配一次检索到的公开时事；没有突破就不要配时事，也不要编新闻。看持仓仍用上面的券商表。
 
 ETF/LOF rows are baskets, not single stocks. Do not run the 65-judge equity pipeline on them; analyze the index + top holdings instead.
